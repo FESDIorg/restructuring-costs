@@ -1,5 +1,7 @@
 # Report a correction
 
+For vulnerabilities, use the [private reporting process](SECURITY.md).
+
 Use the [correction template](.github/ISSUE_TEMPLATE/correction.md) for public evidence. Send private evidence directly to [data@fesdi.org](mailto:data@fesdi.org). Keep company files, private prompts, credentials and correspondence out of Git and third-party AI services.
 
 1. Identify the version DOI, country, case number and field. Quote the original value and propose a replacement with units.
@@ -23,4 +25,10 @@ python3 scripts/check_citation.py
 git diff --exit-code -- archive provenance
 ```
 
-Report the environment, commands, results and open issues. Keep dependency changes separate. Regenerate a changed lock with the command in its header and repeat the checks in a new environment.
+Report the environment, commands, results and open issues. Keep dependency changes separate from data corrections.
+
+## Review dependency updates
+
+GitHub monitors [model dependencies](requirements.txt) and [citation dependencies](citation/requirements.txt). Each file pins versions and hashes. The original `.lock` paths forward pip to these files so the version 1.0 installation commands still work.
+
+Review the advisory and the proposed changes to both dependencies and hashes. For a direct dependency, keep the corresponding `requirements.in` file in sync. To regenerate a manifest, run the command in its header from the repository root. Repeat the checks above in a fresh environment before merging. Preserve the published tag, archive and provenance files.
