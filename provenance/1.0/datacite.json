@@ -1,0 +1,78 @@
+{
+  "doi": "10.5281/zenodo.23889748",
+  "titles": [
+    {
+      "title": "Restructuring costs in 24 countries"
+    }
+  ],
+  "creators": [
+    {
+      "name": "Foundation for the Economic Study of Disruptive Innovation (FESDI)",
+      "nameType": "Organizational",
+      "nameIdentifiers": [],
+      "affiliation": []
+    },
+    {
+      "name": "Coste, Oliver",
+      "nameType": "Personal",
+      "givenName": "Oliver",
+      "familyName": "Coste",
+      "affiliation": [
+        "Foundation for the Economic Study of Disruptive Innovation (FESDI)"
+      ],
+      "nameIdentifiers": []
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Sellier, Louis",
+      "nameType": "Personal",
+      "givenName": "Louis",
+      "familyName": "Sellier",
+      "affiliation": [
+        "Foundation for the Economic Study of Disruptive Innovation (FESDI)"
+      ],
+      "contributorType": "DataManager",
+      "nameIdentifiers": [
+        {
+          "nameIdentifier": "0009-0003-8675-5454",
+          "nameIdentifierScheme": "ORCID"
+        }
+      ]
+    }
+  ],
+  "publisher": "Zenodo",
+  "version": "1.0",
+  "dates": [
+    {
+      "date": "2026-11-02",
+      "dateType": "Issued"
+    },
+    {
+      "date": "2026-11-02",
+      "dateType": "Available"
+    }
+  ],
+  "rightsList": [
+    {
+      "rights": "Creative Commons Attribution 4.0 International",
+      "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+      "schemeUri": "https://spdx.org/licenses/",
+      "rightsIdentifier": "cc-by-4.0",
+      "rightsIdentifierScheme": "SPDX"
+    },
+    {
+      "rights": "© 2026 Foundation for the Economic Study of Disruptive Innovation (FESDI).",
+      "rightsUri": "http://rightsstatements.org/vocab/InC/1.0/"
+    }
+  ],
+  "types": {
+    "ris": "DATA",
+    "bibtex": "misc",
+    "citeproc": "dataset",
+    "schemaOrg": "Dataset",
+    "resourceType": "",
+    "resourceTypeGeneral": "Dataset"
+  },
+  "url": "https://zenodo.org/doi/10.5281/zenodo.23889748"
+}

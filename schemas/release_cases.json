@@ -1,0 +1,322 @@
+{
+  "path": "release_cases.csv",
+  "encoding": "utf-8-sig",
+  "primaryKey": [
+    "country",
+    "case_no"
+  ],
+  "fields": [
+    {
+      "name": "country",
+      "description": "Country of dismissal",
+      "type": "string",
+      "missing": []
+    },
+    {
+      "name": "case_no",
+      "description": "Case identifier within the country",
+      "type": "string",
+      "missing": []
+    },
+    {
+      "name": "company_plan",
+      "description": "Employer and plan label",
+      "type": "string",
+      "missing": []
+    },
+    {
+      "name": "plan_year",
+      "description": "Announcement or start",
+      "type": "integer",
+      "missing": [
+        ""
+      ],
+      "unit": "year"
+    },
+    {
+      "name": "jobs",
+      "description": "Reductions used as weights, including fractional values",
+      "type": "number",
+      "missing": [],
+      "unit": "jobs"
+    },
+    {
+      "name": "months_salary",
+      "description": "Employer cost per job cut",
+      "type": "number",
+      "missing": [
+        ""
+      ],
+      "unit": "months of gross salary"
+    },
+    {
+      "name": "in_headline_average",
+      "description": "1 marks inclusion, subject to positive jobs",
+      "type": "string",
+      "missing": [],
+      "enum": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "name": "sector_code",
+      "description": "Semicolon-separated codes. K kept, S special state rules, M former monopoly or local transport, T telecom operator, F bank or insurer, U utility",
+      "type": "string",
+      "missing": [],
+      "enum": [
+        "F",
+        "K",
+        "M",
+        "M;T",
+        "S",
+        "S;F",
+        "S;M",
+        "S;M;T",
+        "S;M;U",
+        "T",
+        "U"
+      ]
+    },
+    {
+      "name": "kept_sector",
+      "description": "Y for sector K",
+      "type": "string",
+      "missing": [],
+      "enum": [
+        "N",
+        "Y"
+      ]
+    },
+    {
+      "name": "evidence_type",
+      "description": "D accounts or filing, A announcement or reported company figure, P payroll or other model, S statutory scenario, Z zero after payroll test",
+      "type": "string",
+      "missing": [],
+      "enum": [
+        "A",
+        "D",
+        "P",
+        "S",
+        "Z"
+      ]
+    },
+    {
+      "name": "geographic_proxy",
+      "description": "Y for group cost against local pay. Blank means no Y flag",
+      "type": "string",
+      "missing": [
+        ""
+      ],
+      "enum": [
+        "Y"
+      ]
+    },
+    {
+      "name": "note",
+      "description": "Sector or evidence note",
+      "type": "string",
+      "missing": [
+        ""
+      ]
+    },
+    {
+      "name": "evidence_detail",
+      "description": "Original evidence label",
+      "type": "string",
+      "missing": [
+        ""
+      ]
+    },
+    {
+      "name": "flags",
+      "description": "Case qualifications",
+      "type": "string",
+      "missing": [
+        ""
+      ]
+    },
+    {
+      "name": "q1_document",
+      "description": "Source type",
+      "type": "string",
+      "missing": [
+        "",
+        "not retained"
+      ],
+      "enum": [
+        "audited accounts",
+        "audited accounts (qualified opinion)",
+        "audited accounts; leavers count: press",
+        "company announcement",
+        "company announcement; leavers count: press",
+        "filing, not audited",
+        "filing, not audited; leavers count: press",
+        "law",
+        "none",
+        "payroll data",
+        "payroll data (no cost disclosed)",
+        "payroll data; leavers count: press",
+        "press"
+      ]
+    },
+    {
+      "name": "q2_amount_status",
+      "description": "Status of amount",
+      "type": "string",
+      "missing": [
+        "",
+        "not retained",
+        "unknown"
+      ],
+      "enum": [
+        "final",
+        "provisional"
+      ]
+    },
+    {
+      "name": "q3_cost_content",
+      "description": "Scope of costs",
+      "type": "string",
+      "missing": [
+        "",
+        "not retained",
+        "unknown"
+      ],
+      "enum": [
+        "employee only",
+        "mixed, upper bound"
+      ]
+    },
+    {
+      "name": "q4_our_allocation",
+      "description": "Research team allocation",
+      "type": "string",
+      "missing": [
+        "",
+        "not retained"
+      ],
+      "enum": [
+        "allocated",
+        "none"
+      ]
+    },
+    {
+      "name": "q5_leavers_count",
+      "description": "Basis for count of leavers",
+      "type": "string",
+      "missing": [
+        "",
+        "not retained"
+      ],
+      "enum": [
+        "announced count",
+        "count proxy",
+        "programme count"
+      ]
+    },
+    {
+      "name": "q6_salary_base",
+      "description": "Source and timing of gross pay",
+      "type": "string",
+      "missing": [
+        "",
+        "not retained",
+        "unknown"
+      ],
+      "enum": [
+        "own accounts, other year",
+        "own accounts, plan year",
+        "sector or national statistics"
+      ]
+    },
+    {
+      "name": "cost_used",
+      "description": "Adjusted plan cost",
+      "type": "number",
+      "missing": [
+        "",
+        "not retained",
+        "unknown"
+      ],
+      "unit": "currency"
+    },
+    {
+      "name": "currency",
+      "description": "Currency of cost and annual pay",
+      "type": "string",
+      "missing": [
+        "",
+        "not retained"
+      ],
+      "enum": [
+        "CHF",
+        "CZK",
+        "DKK",
+        "EUR",
+        "GBP",
+        "HUF",
+        "ILS",
+        "JPY",
+        "KRW",
+        "NOK",
+        "PLN",
+        "SEK",
+        "TWD",
+        "USD"
+      ]
+    },
+    {
+      "name": "pay_used",
+      "description": "Annual gross pay per job",
+      "type": "number",
+      "missing": [
+        "",
+        "not retained",
+        "unknown"
+      ],
+      "unit": "currency per job per year"
+    },
+    {
+      "name": "pay_year",
+      "description": "Pay reference year",
+      "type": "integer",
+      "missing": [
+        "",
+        "unknown"
+      ],
+      "unit": "year"
+    },
+    {
+      "name": "pay_year_note",
+      "description": "Fiscal year or adjustment",
+      "type": "string",
+      "missing": [
+        ""
+      ]
+    },
+    {
+      "name": "sources",
+      "description": "Evidence references, including page numbers where available",
+      "type": "string",
+      "missing": [
+        "",
+        "not retained"
+      ]
+    },
+    {
+      "name": "key_sensitivity",
+      "description": "Alternative assumption and its impact",
+      "type": "string",
+      "missing": [
+        ""
+      ]
+    },
+    {
+      "name": "employer_group",
+      "description": "Employer grouping within country",
+      "type": "string",
+      "missing": []
+    }
+  ]
+}

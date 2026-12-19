@@ -1,0 +1,254 @@
+{
+  "description": "Independent verification baseline for FESDI version 1.0. Raw file digests and case counts are from the cited deposit. Comparison rules are proposed repository tests.",
+  "doi": "10.5281/zenodo.23889748",
+  "title": "Restructuring costs in 24 countries",
+  "version": "1.0",
+  "publication_date": "2026-11-02",
+  "record_url": "https://zenodo.org/records/23889748",
+  "zip": "FESDI_restructuring_costs_v1.0.zip",
+  "zip_root": "FESDI_restructuring_costs_v1.0/",
+  "deposit_files": {
+    "CODEBOOK.md": {
+      "bytes": 4897,
+      "sha256": "989b96304c739b34e7374e95fe96557b247f06c9dfeeaf48f3d34f6efeaea3a3"
+    },
+    "FESDI_restructuring_costs_v1.0.zip": {
+      "bytes": 580465,
+      "sha256": "e8cbdd2526b4041903882b7552f929e689967b6e89b39b910ba64dafc1741603"
+    },
+    "Method_and_status_v1.0.pdf": {
+      "bytes": 202957,
+      "sha256": "d7eb3f0b1ccb924f750cfc674b4c0b1418058855ff4ba3f897f2cd4f065fc539"
+    },
+    "README.md": {
+      "bytes": 6201,
+      "sha256": "5c2c8d50609ebfebf8069c93f9ebd284930c171a996372f5685592fe8d2e76e9"
+    },
+    "SHA256SUMS.txt": {
+      "bytes": 604,
+      "sha256": "4ad681d47ada043e656c895745b9ea2ebf519dfc6e149b7472b2564312c0dc83"
+    },
+    "country_results.csv": {
+      "bytes": 4058,
+      "sha256": "6c475ea10830bdc93aebcecf926f5c96c30d2a217b3248be16dcb7d0c6e733c5"
+    },
+    "recompute.py": {
+      "bytes": 7149,
+      "sha256": "49a35660edf9e8dd95ed2ade6779603453a670dcc8a402d6f1dfe02c2153d2e7"
+    },
+    "release_cases.csv": {
+      "bytes": 1087238,
+      "sha256": "873addc617aa51d715d0e6ed4b0d5a9051d8fb79e7709955f6331fdc23fc339b"
+    }
+  },
+  "sha256sums_covers": [
+    "CODEBOOK.md",
+    "FESDI_restructuring_costs_v1.0.zip",
+    "Method_and_status_v1.0.pdf",
+    "README.md",
+    "country_results.csv",
+    "recompute.py",
+    "release_cases.csv"
+  ],
+  "standalone_to_archive_member": {
+    "CODEBOOK.md": "CODEBOOK.md",
+    "Method_and_status_v1.0.pdf": "docs/Method_and_status_v1.0.pdf",
+    "README.md": "README.md",
+    "country_results.csv": "country_results.csv",
+    "recompute.py": "recompute.py",
+    "release_cases.csv": "release_cases.csv"
+  },
+  "archive_members": {
+    "CODEBOOK.md": {
+      "bytes": 4897,
+      "sha256": "989b96304c739b34e7374e95fe96557b247f06c9dfeeaf48f3d34f6efeaea3a3"
+    },
+    "README.md": {
+      "bytes": 6201,
+      "sha256": "5c2c8d50609ebfebf8069c93f9ebd284930c171a996372f5685592fe8d2e76e9"
+    },
+    "audit_sample.csv": {
+      "bytes": 30972,
+      "sha256": "25056d64b79fc8230a80d9a5386b52e1f0f455e54d092de13a41eed135eccf91"
+    },
+    "country_results.csv": {
+      "bytes": 4058,
+      "sha256": "6c475ea10830bdc93aebcecf926f5c96c30d2a217b3248be16dcb7d0c6e733c5"
+    },
+    "docs/Method_and_status_v1.0.pdf": {
+      "bytes": 202957,
+      "sha256": "d7eb3f0b1ccb924f750cfc674b4c0b1418058855ff4ba3f897f2cd4f065fc539"
+    },
+    "docs/START_HERE_v1.0.pdf": {
+      "bytes": 148285,
+      "sha256": "dabcd85fd9ec9866e6764511e0aff0ee2b63579c70a836b43a7fd40132349456"
+    },
+    "large_tech_estimate/README.md": {
+      "bytes": 5787,
+      "sha256": "c3c976fe1d03d97943e4d8a09e160101b8a94e12e67d060ff62e0a5ba04aac00"
+    },
+    "large_tech_estimate/cases.csv": {
+      "bytes": 114422,
+      "sha256": "ca0fa17e71ea88b79b42a045778a41d4d56d659db279ae820af9b699aa91623d"
+    },
+    "large_tech_estimate/coefficients.csv": {
+      "bytes": 15560,
+      "sha256": "d8d89368d355f607f8cd3e9b67d9c1a234891f993d2de5445115532f7c1a5631"
+    },
+    "large_tech_estimate/model.py": {
+      "bytes": 4659,
+      "sha256": "730372c6103474a98bfca4ff27522b569bf8bcbce319efa5d40d50efa85874a7"
+    },
+    "large_tech_estimate/results.csv": {
+      "bytes": 2349,
+      "sha256": "8e5d1af5d9d42982006a2c6cc943ce573f78ebbebfb5aed776fb09ca885000b9"
+    },
+    "large_tech_estimate/results_previous_31Oct2026.csv": {
+      "bytes": 2370,
+      "sha256": "e9ee145a598d5580b480867cef388053e6970c44abd1a0fd247bf1f3053293e7"
+    },
+    "leave_one_employer_out.csv": {
+      "bytes": 48786,
+      "sha256": "f8194386f8f0573f2d5349e466a80dfe6a2d1ffa92ba6b5d884a27a5cc77bc0e"
+    },
+    "rankings.csv": {
+      "bytes": 1148,
+      "sha256": "ed8d4fef6327684f0809c4b40b8e95028d64a835325170318102856919cd16d2"
+    },
+    "recompute.py": {
+      "bytes": 7149,
+      "sha256": "49a35660edf9e8dd95ed2ade6779603453a670dcc8a402d6f1dfe02c2153d2e7"
+    },
+    "release_cases.csv": {
+      "bytes": 1087238,
+      "sha256": "873addc617aa51d715d0e6ed4b0d5a9051d8fb79e7709955f6331fdc23fc339b"
+    },
+    "summary_tables/Innovation_indicators.csv": {
+      "bytes": 7995,
+      "sha256": "9aa3ca24d8f8d9b4e57dbcc9a15184f00575f58c808c57cef090eb6928bb8c93"
+    },
+    "summary_tables/Sources_and_method.csv": {
+      "bytes": 8421,
+      "sha256": "e6065c47573e004c878b26ba33a9f86117ad604367b485f05f2e4b4a595a9e0e"
+    },
+    "summary_tables/Summary.csv": {
+      "bytes": 10221,
+      "sha256": "9e2d295f010f5c8735b4c2ad1c6ff07fa97db91742f82eee20e57d6a98d7c9bf"
+    }
+  },
+  "sample_sizes": {
+    "screened": 1809,
+    "unique_case_keys": 1809,
+    "countries": 24,
+    "retained": 1743,
+    "screened_out": 66,
+    "kept": 1303,
+    "kept_disclosed": 1026,
+    "model_input": 1303,
+    "model_used": 1290,
+    "model_excluded_by_country": {
+      "Sweden": 13
+    },
+    "audit_sample": 50
+  },
+  "case_key": [
+    "country",
+    "case_no"
+  ],
+  "retained_edge_cases": {
+    "fractional_jobs": 33,
+    "missing_plan_year": 27,
+    "unknown_cost_or_pay": [
+      {
+        "country": "Austria",
+        "case_no": "16",
+        "evidence_type": "S"
+      }
+    ]
+  },
+  "expected_outputs": [
+    {
+      "path": "country_results.csv",
+      "rows": 24,
+      "key": [
+        "country"
+      ],
+      "compare": "exact_csv_fields"
+    },
+    {
+      "path": "rankings.csv",
+      "rows": 24,
+      "key": [
+        "country"
+      ],
+      "compare": "exact_csv_fields"
+    },
+    {
+      "path": "leave_one_employer_out.csv",
+      "rows": 1053,
+      "key": [
+        "country",
+        "employer_group"
+      ],
+      "compare": "exact_csv_fields"
+    },
+    {
+      "path": "large_tech_estimate/results.csv",
+      "rows": 24,
+      "key": [
+        "country"
+      ],
+      "compare": "exact_csv_fields"
+    },
+    {
+      "path": "large_tech_estimate/coefficients.csv",
+      "rows": 98,
+      "key": [
+        "country",
+        "term"
+      ],
+      "compare": "exact_keys_and_missingness_with_numeric_tolerance",
+      "absolute_tolerance": 1e-12,
+      "relative_tolerance": 1e-10
+    }
+  ],
+  "measure_unit": "Months of gross salary per job cut",
+  "model_summary_mapping": {
+    "source": "large_tech_estimate/results.csv",
+    "field": "column_M",
+    "target": "summary_tables/Summary.csv",
+    "column": "N",
+    "match_by": "country",
+    "countries": 24
+  },
+  "example_checks": {
+    "France": {
+      "kept_cases": 78,
+      "avg_kept": 28.5018,
+      "model_cases": 78,
+      "column_H": 28.5,
+      "column_M": 31.6
+    },
+    "Sweden": {
+      "kept_cases": 38,
+      "avg_kept": 13.8333,
+      "model_cases": 25,
+      "column_H": 5.3,
+      "column_M": 10.0
+    },
+    "Israel": {
+      "kept_cases": 25,
+      "avg_kept": 12.4625,
+      "model_cases": 25,
+      "column_H": 12.5,
+      "column_M": 2.9
+    },
+    "Lithuania": {
+      "kept_cases": 3,
+      "avg_kept": 2.554,
+      "model_cases": 3,
+      "column_H": 2.6,
+      "column_M": 2.6
+    }
+  }
+}

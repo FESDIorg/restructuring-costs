@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+type: dataset
+message: "Please cite the Zenodo dataset. Louis Sellier contributed as Data Manager."
+title: "Restructuring costs in 24 countries"
+authors:
+  - name: Foundation for the Economic Study of Disruptive Innovation (FESDI)
+  - family-names: Coste
+    given-names: Oliver
+version: "1.0"
+date-released: 2026-11-02
+doi: 10.5281/zenodo.23889748
+url: https://zenodo.org/records/23889748
+license: CC-BY-4.0

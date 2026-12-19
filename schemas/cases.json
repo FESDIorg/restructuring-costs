@@ -1,0 +1,139 @@
+{
+  "path": "large_tech_estimate/cases.csv",
+  "encoding": "utf-8-sig",
+  "primaryKey": [
+    "country",
+    "case_no"
+  ],
+  "fields": [
+    {
+      "name": "country",
+      "description": "Same country as the release case",
+      "type": "string",
+      "missing": []
+    },
+    {
+      "name": "case_no",
+      "description": "Case identifier within the country",
+      "type": "string",
+      "missing": []
+    },
+    {
+      "name": "jobs",
+      "description": "Same weight as the release case",
+      "type": "number",
+      "missing": [],
+      "unit": "jobs"
+    },
+    {
+      "name": "months",
+      "description": "Employer cost per job cut at four decimals",
+      "type": "number",
+      "missing": [],
+      "unit": "months of gross salary"
+    },
+    {
+      "name": "group_staff_band",
+      "description": "Worldwide group headcount band, k means thousand",
+      "type": "string",
+      "missing": [],
+      "enum": [
+        "1-5k",
+        "20-100k",
+        "5-20k",
+        "<1k",
+        "<=5k (band not recorded)",
+        ">5k (band not recorded)",
+        ">=100k"
+      ]
+    },
+    {
+      "name": "large_group_gt5000",
+      "description": "1 if group has over 5000 staff",
+      "type": "string",
+      "missing": [],
+      "enum": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "name": "tech_industry",
+      "description": "1 for broad technology category including vehicles and components",
+      "type": "string",
+      "missing": [],
+      "enum": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "name": "staff_type",
+      "description": "Q qualified, P production, X mixed or unclear",
+      "type": "string",
+      "missing": [],
+      "enum": [
+        "P",
+        "Q",
+        "X"
+      ]
+    },
+    {
+      "name": "qualified",
+      "description": "Q maps to 1, P to 0 and X to 0.5",
+      "type": "number",
+      "missing": [],
+      "unit": "score",
+      "enum": [
+        "0",
+        "0.5",
+        "1"
+      ]
+    },
+    {
+      "name": "log_jobs_over_1000",
+      "description": "Natural log of the ratio of jobs to 1000",
+      "type": "number",
+      "missing": [],
+      "unit": "log ratio"
+    },
+    {
+      "name": "classification_confidence",
+      "description": "H high, M medium, L low or not recorded",
+      "type": "string",
+      "missing": [
+        "not recorded"
+      ],
+      "enum": [
+        "H",
+        "L",
+        "M"
+      ]
+    },
+    {
+      "name": "classification_note",
+      "description": "Research team note",
+      "type": "string",
+      "missing": [
+        ""
+      ]
+    },
+    {
+      "name": "in_model",
+      "description": "1 includes the plan in the model only",
+      "type": "string",
+      "missing": [],
+      "enum": [
+        "0",
+        "1"
+      ]
+    }
+  ],
+  "foreignKey": {
+    "path": "release_cases.csv",
+    "fields": [
+      "country",
+      "case_no"
+    ]
+  }
+}

@@ -1,0 +1,1054 @@
+country,employer_group,cases_removed,case_numbers,share_of_kept_numerator,avg_kept,avg_kept_without_employer
+Austria,opel,2,9 10,0.5179,14.8519,8.4543
+Austria,schaeffler,1,12,0.1025,14.8519,14.7263
+Austria,infineon,1,1,0.097,14.8519,14.5513
+Austria,at&s,3,2 5 7,0.0937,14.8519,15.3691
+Austria,steyr,2,11 14,0.0363,14.8519,16.182
+Austria,lenzing,1,3,0.0358,14.8519,15.2649
+Austria,magna,1,13,0.0321,14.8519,17.2156
+Austria,tridonic,1,4,0.0293,14.8519,14.9405
+Austria,mondi,1,6,0.0263,14.8519,14.9553
+Austria,ktm,1,16,0.0146,14.8519,15.6007
+Austria,engel,1,15,0.0145,14.8519,15.8604
+Belgium,ford,1,32,0.1664,39.9236,37.8764
+Belgium,volkswagen,1,48,0.1247,39.9236,38.1582
+Belgium,opel,2,38 47,0.1018,39.9236,39.7658
+Belgium,audi,1,1,0.0993,39.9236,39.0793
+Belgium,caterpillar,2,18 28,0.098,39.9236,38.9798
+Belgium,cora,2,2 74,0.0405,39.9236,39.9876
+Belgium,delhaize,1,26,0.0324,39.9236,40.678
+Belgium,janssen,2,40 46,0.0254,39.9236,39.7944
+Belgium,makro,2,22 73,0.0178,39.9236,40.2009
+Belgium,sappi,1,11,0.0164,39.9236,39.9959
+Belgium,fedex,1,7,0.0153,39.9236,39.7111
+Belgium,saint-gobain,2,27 29,0.0151,39.9236,39.9637
+Belgium,agfa-gevaert,2,50 70,0.0137,39.9236,41.0717
+Belgium,ontex,2,4 53,0.0134,39.9236,40.0255
+Belgium,sonaca,2,72 82,0.0126,39.9236,39.8744
+Belgium,ucb,1,45,0.0119,39.9236,40.0087
+Belgium,ibm,2,54 84,0.0105,39.9236,39.935
+Belgium,nlmk,1,86,0.0104,39.9236,39.8967
+Belgium,duracell,1,34,0.0096,39.9236,39.8711
+Belgium,johnson matthey,1,36,0.0084,39.9236,39.8908
+Belgium,axalta,1,15,0.0062,39.9236,39.9849
+Belgium,fbfc,1,35,0.0059,39.9236,39.8566
+Belgium,celanese,1,8,0.0058,39.9236,39.9133
+Belgium,feilo,1,19,0.0058,39.9236,39.8481
+Belgium,holcim,1,56,0.0057,39.9236,39.849
+Belgium,jacobs,1,20,0.0057,39.9236,39.9378
+Belgium,renault,1,43,0.0049,39.9236,39.9197
+Belgium,johnson controls,1,37,0.0049,39.9236,39.9385
+Belgium,lilly,1,49,0.0046,39.9236,39.9017
+Belgium,photovoltech,1,69,0.0042,39.9236,40.0238
+Belgium,eds,1,44,0.0042,39.9236,40.0931
+Belgium,tessenderlo,2,62 71,0.0042,39.9236,40.0039
+Belgium,avery,2,3 9,0.004,39.9236,40.1139
+Belgium,agc,1,55,0.0038,39.9236,40.0508
+Belgium,wyeth,1,39,0.0032,39.9236,39.929
+Belgium,diamant,1,61,0.0032,39.9236,39.9411
+Belgium,snop,1,92,0.0031,39.9236,39.966
+Belgium,bekaert,1,75,0.0031,39.9236,40.0284
+Belgium,munters,1,80,0.0031,39.9236,39.9977
+Belgium,samsonite,1,41,0.0029,39.9236,40.0016
+Belgium,doosan,1,23,0.0029,39.9236,39.9963
+Belgium,techspace,1,83,0.0028,39.9236,39.9908
+Belgium,galapagos,1,76,0.0027,39.9236,40.1091
+Belgium,decotrim,1,52,0.0027,39.9236,40.0261
+Belgium,tenneco,1,31,0.0027,39.9236,39.9854
+Belgium,wolters,1,60,0.0026,39.9236,39.926
+Belgium,jlg,1,17,0.0026,39.9236,40.0124
+Belgium,renolit,1,33,0.0026,39.9236,39.9731
+Belgium,onsemi,1,91,0.0025,39.9236,39.9346
+Belgium,ingram,1,67,0.0024,39.9236,39.9535
+Belgium,bose,1,12,0.0024,39.9236,39.9976
+Belgium,ngk,1,51,0.0024,39.9236,39.964
+Belgium,havells,1,42,0.0024,39.9236,39.9595
+Belgium,worldline,1,77,0.0022,39.9236,39.967
+Belgium,thales,1,5,0.002,39.9236,39.9383
+Belgium,innovia,1,10,0.002,39.9236,39.9733
+Belgium,mactac,1,24,0.002,39.9236,39.9903
+Belgium,emgo,1,58,0.002,39.9236,40.0792
+Belgium,rtl,1,16,0.002,39.9236,39.9054
+Belgium,staples,1,87,0.0019,39.9236,40.0373
+Belgium,oriflame,1,68,0.0019,39.9236,40.0477
+Belgium,nokia,1,78,0.0018,39.9236,39.9939
+Belgium,iteos,1,65,0.0017,39.9236,40.0083
+Belgium,punch,1,89,0.0016,39.9236,40.0136
+Belgium,plastic,1,30,0.0016,39.9236,39.984
+Belgium,rogers,1,6,0.0015,39.9236,39.9579
+Belgium,ifg,1,79,0.0015,39.9236,40.0198
+Belgium,lear,1,81,0.0013,39.9236,40.0267
+Belgium,ineos,1,88,0.0013,39.9236,40.002
+Belgium,pb,1,90,0.0012,39.9236,39.956
+Belgium,nyrstar,1,14,0.0012,39.9236,40.0006
+Belgium,cisco,1,63,0.0012,39.9236,40.0026
+Belgium,service,1,59,0.001,39.9236,39.9667
+Belgium,henogen,1,66,0.0008,39.9236,39.9616
+Belgium,cmk,1,57,0.0005,39.9236,40.0126
+Belgium,catalent,1,64,0.0003,39.9236,40.0184
+Czech Republic,ispat,1,73,0.2607,8.0284,6.369
+Czech Republic,mittal,1,13,0.1868,8.0284,6.8863
+Czech Republic,arcelormittal,2,12 23,0.0986,8.0284,7.8224
+Czech Republic,adient,1,1,0.0332,8.0284,8.1135
+Czech Republic,op,2,90 91,0.0245,8.0284,8.4534
+Czech Republic,okk,1,72,0.0214,8.0284,8.0144
+Czech Republic,hitachi,1,24,0.0189,8.0284,8.1326
+Czech Republic,spolana,1,17,0.0166,8.0284,8.0523
+Czech Republic,tpca,1,80,0.0149,8.0284,8.0146
+Czech Republic,vitkovice,1,25,0.0136,8.0284,8.0143
+Czech Republic,pleas,1,81,0.0125,8.0284,8.0522
+Czech Republic,orkla,1,46,0.0116,8.0284,8.0145
+Czech Republic,cz,1,89,0.0107,8.0284,8.0072
+Czech Republic,aaa,1,103,0.0103,8.0284,8.1709
+Czech Republic,evraz,1,38,0.01,8.0284,8.0115
+Czech Republic,hella,1,28,0.0097,8.0284,8.0943
+Czech Republic,plzensky,1,41,0.0096,8.0284,7.9988
+Czech Republic,aero,2,30 53,0.0096,8.0284,8.1605
+Czech Republic,delphi,1,34,0.0091,8.0284,8.0989
+Czech Republic,yokohama,1,3,0.0087,8.0284,8.0536
+Czech Republic,akuma,1,70,0.0083,8.0284,8.0188
+Czech Republic,visteon,1,104,0.0081,8.0284,8.1397
+Czech Republic,advanced,1,54,0.0075,8.0284,8.0315
+Czech Republic,zdb,1,77,0.0074,8.0284,8.1294
+Czech Republic,trelleborg,1,44,0.007,8.0284,8.0104
+Czech Republic,wotan,1,51,0.0066,8.0284,8.1191
+Czech Republic,pegatron,1,52,0.0063,8.0284,8.0922
+Czech Republic,bosch,1,105,0.0063,8.0284,8.114
+Czech Republic,kazeto,2,64 74,0.0059,8.0284,8.0793
+Czech Republic,elcatec,1,20,0.0059,8.0284,8.0282
+Czech Republic,lasselsberger,2,65 96,0.0059,8.0284,8.1037
+Czech Republic,cutisin,1,87,0.0059,8.0284,8.0125
+Czech Republic,foxconn,1,55,0.0053,8.0284,8.0375
+Czech Republic,expedia,1,19,0.0051,8.0284,8.0987
+Czech Republic,valcovny,1,92,0.0051,8.0284,8.035
+Czech Republic,hartmann-rico,1,37,0.005,8.0284,8.067
+Czech Republic,zetor,2,31 35,0.005,8.0284,8.0937
+Czech Republic,motorpal,1,79,0.005,8.0284,8.0966
+Czech Republic,pekarna,1,43,0.0049,8.0284,8.0575
+Czech Republic,seba,1,82,0.0048,8.0284,8.0818
+Czech Republic,deza,1,2,0.0048,8.0284,8.0274
+Czech Republic,slevarna,1,42,0.0048,8.0284,8.0453
+Czech Republic,grammer,1,50,0.0046,8.0284,8.0907
+Czech Republic,unilin,1,36,0.0043,8.0284,8.0477
+Czech Republic,masokombinat,1,4,0.0041,8.0284,8.0682
+Czech Republic,strabag,1,57,0.0037,8.0284,8.0784
+Czech Republic,dr.,1,32,0.0034,8.0284,8.0372
+Czech Republic,avia,1,49,0.0033,8.0284,8.0738
+Czech Republic,ton,1,67,0.0033,8.0284,8.0976
+Czech Republic,jitona,1,48,0.0032,8.0284,8.0598
+Czech Republic,bontaz,1,86,0.0031,8.0284,8.0625
+Czech Republic,brose,1,69,0.003,8.0284,8.0518
+Czech Republic,meopta-optika,1,58,0.0029,8.0284,8.0683
+Czech Republic,btv,1,78,0.0029,8.0284,8.0683
+Czech Republic,ohl,1,93,0.0029,8.0284,8.0683
+Czech Republic,jablonex,1,101,0.0029,8.0284,8.0683
+Czech Republic,on,1,18,0.0029,8.0284,8.0675
+Czech Republic,metso,1,56,0.0024,8.0284,8.0603
+Czech Republic,petrof,1,68,0.002,8.0284,8.0761
+Czech Republic,silon,1,88,0.0019,8.0284,8.0541
+Czech Republic,kostelecke,1,75,0.0019,8.0284,8.0504
+Czech Republic,spolchemie,1,63,0.0019,8.0284,8.0771
+Czech Republic,panasonic,1,76,0.0018,8.0284,8.0533
+Czech Republic,veba,1,27,0.0018,8.0284,8.0523
+Czech Republic,bata,1,97,0.0018,8.0284,8.0523
+Czech Republic,tchas,1,98,0.0017,8.0284,8.0519
+Czech Republic,oez,1,62,0.0016,8.0284,8.0503
+Czech Republic,kvs,1,99,0.0016,8.0284,8.0503
+Czech Republic,ocz,1,95,0.0016,8.0284,8.0501
+Czech Republic,semperflex,1,61,0.0015,8.0284,8.0483
+Czech Republic,megatech,1,94,0.0015,8.0284,8.0483
+Czech Republic,head,1,39,0.0014,8.0284,8.0586
+Czech Republic,opavlen,1,83,0.0012,8.0284,8.0587
+Denmark,danish,6,11 43 44 45 46 87,0.1637,2.8271,2.8045
+Denmark,siemens,6,37 38 39 49 92 97,0.1383,2.8271,2.8345
+Denmark,kmd,2,9 10,0.121,2.8271,2.5321
+Denmark,lm,3,13 24 73,0.0658,2.8271,2.7443
+Denmark,arla,2,91 98,0.0624,2.8271,2.7418
+Denmark,vestas,7,33 36 64 86 89 90 96,0.0613,2.8271,2.9885
+Denmark,csc,1,8,0.0418,2.8271,2.7549
+Denmark,ibm,1,54,0.0396,2.8271,2.738
+Denmark,odense,3,60 78 79,0.0328,2.8271,2.8044
+Denmark,novozymes,1,5,0.0281,2.8271,2.7621
+Denmark,nokia,1,42,0.0253,2.8271,2.869
+Denmark,carlsberg,1,29,0.0226,2.8271,2.7971
+Denmark,magasin,1,21,0.0212,2.8271,2.7905
+Denmark,ferring,1,20,0.017,2.8271,2.804
+Denmark,lind,1,48,0.0141,2.8271,2.8477
+Denmark,bae,1,7,0.0137,2.8271,2.807
+Denmark,royal,1,25,0.0133,2.8271,2.813
+Denmark,danfoss,1,35,0.0117,2.8271,2.8352
+Denmark,thorn,1,58,0.0113,2.8271,2.8236
+Denmark,roulunds,1,26,0.0108,2.8271,2.8165
+Denmark,bladt,2,68 71,0.0084,2.8271,2.8448
+Denmark,fiberline,1,2,0.0081,2.8271,2.8241
+Denmark,flextronics,1,15,0.0074,2.8271,2.8392
+Denmark,agco,1,52,0.0074,2.8271,2.8417
+Denmark,vestfrost,3,55 76 77,0.0067,2.8271,2.8787
+Denmark,linak,1,67,0.0057,2.8271,2.8343
+Denmark,nne,1,22,0.0052,2.8271,2.8265
+Denmark,huscompagniet,1,6,0.005,2.8271,2.8305
+Denmark,a.,1,28,0.0048,2.8271,2.8282
+Denmark,tulip,4,40 57 59 72,0.0048,2.8271,2.9339
+Denmark,rationel,1,74,0.0031,2.8271,2.8396
+Denmark,kopenhagen,1,70,0.0029,2.8271,2.8366
+Denmark,danyard,1,84,0.0025,2.8271,2.8377
+Denmark,flsmidth,2,65 80,0.0025,2.8271,2.8642
+Denmark,duferco,1,1,0.0021,2.8271,2.8357
+Denmark,nissens,2,56 85,0.002,2.8271,2.8619
+Denmark,simcorp,1,93,0.0019,2.8271,2.8358
+Denmark,cowi,1,66,0.0013,2.8271,2.847
+Denmark,maersk,1,95,0.0009,2.8271,2.84
+Denmark,aluwind,1,88,0.0008,2.8271,2.8366
+Denmark,toms,1,94,0.0005,2.8271,2.8434
+Denmark,coloplast,1,34,0.0,2.8271,2.8628
+Denmark,gl,1,41,0.0,2.8271,2.8707
+Denmark,falck,1,47,0.0,2.8271,2.8958
+Denmark,sauer-danfoss,3,50 51 53,0.0,2.8271,2.9396
+Finland,neste,3,1 4 6,0.2584,5.7841,5.5082
+Finland,metso,1,15,0.0982,5.7841,5.7663
+Finland,nokian,2,19 21,0.0945,5.7841,5.7412
+Finland,valmet,1,5,0.0744,5.7841,5.6775
+Finland,stockmann,1,20,0.0632,5.7841,5.8038
+Finland,poyry,1,14,0.0611,5.7841,6.0281
+Finland,metsa,1,3,0.0527,5.7841,5.691
+Finland,hkscan,2,17 24,0.0492,5.7841,5.9224
+Finland,veikkaus,1,8,0.0487,5.7841,5.7743
+Finland,cgi,1,16,0.0472,5.7841,5.8214
+Finland,orion,1,7,0.0471,5.7841,5.8064
+Finland,ruokakesko,1,9,0.0403,5.7841,5.8294
+Finland,pkc,1,23,0.0327,5.7841,5.7782
+Finland,valtra,1,11,0.0325,5.7841,5.7926
+France,peugeot,2,84 85,0.2258,28.5018,34.3686
+France,renault,1,82,0.0915,28.5018,29.6723
+France,ford,1,52,0.0571,28.5018,27.5514
+France,sanofi-aventis,3,46 47 91,0.0538,28.5018,27.6102
+France,novartis,1,26,0.0399,28.5018,27.7371
+France,mfpm,1,86,0.0377,28.5018,28.9811
+France,alcatel-lucent,2,48 60,0.0307,28.5018,28.2513
+France,ge,3,18 42 62,0.0296,28.5018,28.2894
+France,nokia,2,7 15,0.0231,28.5018,28.3578
+France,lilly,1,90,0.023,28.5018,28.0466
+France,galderma,1,61,0.0219,28.5018,28.3133
+France,daiichi,1,68,0.018,28.5018,28.2164
+France,exxonmobil,1,22,0.0167,28.5018,28.4894
+France,pharma,1,36,0.0152,28.5018,28.4177
+France,pernod,1,45,0.0146,28.5018,28.3105
+France,vallourec,1,87,0.0139,28.5018,28.4017
+France,sanofi,1,17,0.0132,28.5018,28.3931
+France,arcelormittal,2,3 13,0.0108,28.5018,28.4826
+France,ricoh,1,54,0.0099,28.5018,28.5131
+France,dell,1,20,0.0098,28.5018,28.4467
+France,cotelle,1,21,0.009,28.5018,28.33
+France,microsoft,1,32,0.0089,28.5018,28.4178
+France,yara,1,27,0.0086,28.5018,28.3661
+France,tupperware,1,59,0.0085,28.5018,28.4501
+France,prisma,1,1,0.0084,28.5018,28.5077
+France,delphi,1,69,0.0082,28.5018,28.4032
+France,essity,1,56,0.0079,28.5018,28.479
+France,autoliv,2,28 41,0.0077,28.5018,28.4129
+France,teva,1,55,0.0075,28.5018,28.4467
+France,astrazeneca,1,39,0.0074,28.5018,28.3873
+France,jtekt,1,12,0.0072,28.5018,28.5389
+France,cisco,1,64,0.007,28.5018,28.4559
+France,conduent,1,44,0.0069,28.5018,28.469
+France,alstom,1,31,0.0065,28.5018,28.4776
+France,agco,1,23,0.0065,28.5018,28.419
+France,nlmk,1,83,0.0064,28.5018,28.4882
+France,ks,1,58,0.0062,28.5018,28.4416
+France,unisys,1,67,0.006,28.5018,28.4369
+France,toolstation,1,16,0.0058,28.5018,28.5828
+France,teleperformance,1,57,0.0057,28.5018,28.5075
+France,3m,1,63,0.0054,28.5018,28.5223
+France,ds,1,11,0.0052,28.5018,28.4269
+France,ericsson,1,8,0.0052,28.5018,28.4631
+France,boiron,1,14,0.0047,28.5018,28.4847
+France,gap,1,43,0.0045,28.5018,28.5775
+France,linde,1,65,0.0043,28.5018,28.4922
+France,sogefi,1,2,0.0043,28.5018,28.4843
+France,otis,1,10,0.0042,28.5018,28.4762
+France,carrier,1,49,0.004,28.5018,28.4616
+France,moteurs,1,37,0.004,28.5018,28.4772
+France,manitou,1,80,0.0039,28.5018,28.5947
+France,remy,1,93,0.0039,28.5018,28.4943
+France,ntn,1,9,0.0037,28.5018,28.4988
+France,impika,1,40,0.0034,28.5018,28.5195
+France,alliance,1,94,0.0034,28.5018,28.4861
+France,saipem,1,66,0.0032,28.5018,28.6158
+France,pepsico,1,38,0.0032,28.5018,28.4934
+France,rfs,1,29,0.0031,28.5018,28.5291
+France,ale,1,70,0.0026,28.5018,28.4942
+France,mersen,1,71,0.0026,28.5018,28.5346
+France,bic,1,50,0.0026,28.5018,28.5103
+France,cegedim,1,4,0.0024,28.5018,28.5141
+France,fast,1,33,0.0023,28.5018,28.5013
+France,bnp,1,51,0.002,28.5018,28.5134
+France,parrot,1,74,0.0019,28.5018,28.5488
+France,faurecia,1,6,0.0019,28.5018,28.5293
+France,axians,1,19,0.0019,28.5018,28.5801
+France,nexity,1,5,0.0018,28.5018,28.5498
+France,vinci,1,97,0.0016,28.5018,28.5783
+Germany,volkswagen,1,134,0.1793,23.1615,21.5258
+Germany,ford-werke,2,20 29,0.1052,23.1615,22.9555
+Germany,mercedes,1,135,0.0978,23.1615,23.0534
+Germany,bosch,1,4,0.0811,23.1615,23.5088
+Germany,sap,2,7 117,0.0568,23.1615,22.749
+Germany,goodyear,3,22 28 43,0.0395,23.1615,23.0205
+Germany,vallourec,2,23 106,0.0294,23.1615,23.0539
+Germany,siemens,1,112,0.0247,23.1615,23.0339
+Germany,philip,2,14 27,0.0224,23.1615,22.9336
+Germany,opel,1,111,0.0198,23.1615,23.4726
+Germany,ge,1,50,0.0184,23.1615,23.0132
+Germany,henkel,1,126,0.0174,23.1615,22.9803
+Germany,nokia,2,92 125,0.0172,23.1615,23.4744
+Germany,merck,1,100,0.0136,23.1615,23.091
+Germany,airbus,2,12 61,0.0129,23.1615,23.413
+Germany,hp russelsheim,1,76,0.0111,23.1615,23.1587
+Germany,karstadt,1,71,0.0109,23.1615,23.1767
+Germany,nycomed,1,96,0.0107,23.1615,23.0729
+Germany,heidelberger,2,9 113,0.0106,23.1615,23.4467
+Germany,upm,4,16 17 45 102,0.01,23.1615,23.1632
+Germany,bat,1,46,0.0096,23.1615,23.1549
+Germany,focus,1,89,0.0091,23.1615,23.2189
+Germany,hella,2,6 62,0.009,23.1615,23.2254
+Germany,linde,2,66 142,0.0089,23.1615,23.2479
+Germany,astrazeneca,2,93 129,0.0069,23.1615,23.1236
+Germany,iav,1,11,0.0065,23.1615,23.1472
+Germany,infineon,1,19,0.0065,23.1615,23.1328
+Germany,nxp,1,133,0.0059,23.1615,23.1455
+Germany,efficiency,1,139,0.0053,23.1615,23.1497
+Germany,tnt,1,81,0.005,23.1615,23.1354
+Germany,gigaset,3,56 95 122,0.0049,23.1615,23.1934
+Germany,sachtleben,1,64,0.0048,23.1615,23.1654
+Germany,m-real,1,105,0.0048,23.1615,23.1462
+Germany,closure,1,140,0.0046,23.1615,23.1443
+Germany,prosiebensat.1,1,24,0.0044,23.1615,23.1487
+Germany,bertrandt,1,8,0.0042,23.1615,23.3661
+Germany,sma,2,2 5,0.0041,23.1615,23.292
+Germany,giesecke,1,70,0.004,23.1615,23.2107
+Germany,mann+hummel,1,34,0.0038,23.1615,23.1409
+Germany,lear,1,25,0.0037,23.1615,23.1614
+Germany,alcatel-lucent,1,90,0.0034,23.1615,23.1613
+Germany,clariant,1,123,0.0033,23.1615,23.1604
+Germany,ucb,1,128,0.0032,23.1615,23.1916
+Germany,schuler,1,30,0.0031,23.1615,23.2015
+Germany,tui,1,107,0.003,23.1615,23.158
+Germany,harman,1,121,0.0029,23.1615,23.245
+Germany,preh,1,13,0.0029,23.1615,23.189
+Germany,nestle,1,44,0.0028,23.1615,23.1819
+Germany,toyota,1,118,0.0027,23.1615,23.2103
+Germany,beiersdorf,1,91,0.0026,23.1615,23.1525
+Germany,atos,1,68,0.0024,23.1615,23.1486
+Germany,siteco,1,83,0.0023,23.1615,23.152
+Germany,allianz,1,38,0.0023,23.1615,23.157
+Germany,nordland,1,37,0.0021,23.1615,23.163
+Germany,prysmian,1,99,0.002,23.1615,23.1506
+Germany,eli,1,82,0.0019,23.1615,23.1537
+Germany,vaillant,1,58,0.0019,23.1615,23.1804
+Germany,deutz,1,114,0.0019,23.1615,23.2528
+Germany,herta,1,98,0.0018,23.1615,23.1455
+Germany,hormann,1,33,0.0018,23.1615,23.2617
+Germany,wabco,1,119,0.0018,23.1615,23.2029
+Germany,caterpillar,1,80,0.0017,23.1615,23.1521
+Germany,hanwha,1,54,0.0017,23.1615,23.2268
+Germany,skf,1,77,0.0017,23.1615,23.2228
+Germany,mhps,1,40,0.0016,23.1615,23.1983
+Germany,sig,1,52,0.0016,23.1615,23.1762
+Germany,elektronik,1,63,0.0016,23.1615,23.1981
+Germany,atlas,1,132,0.0015,23.1615,23.2036
+Germany,indorama,1,15,0.0015,23.1615,23.1736
+Germany,unilever,1,120,0.0015,23.1615,23.1647
+Germany,steelcase,1,79,0.0015,23.1615,23.1863
+Germany,canon,1,131,0.0014,23.1615,23.1729
+Germany,aeg,1,108,0.0014,23.1615,23.1961
+Germany,manroland,1,73,0.0014,23.1615,23.1794
+Germany,alno,1,130,0.0013,23.1615,23.1947
+Germany,kathrein,1,59,0.0012,23.1615,23.2913
+Germany,saint-gobain,1,36,0.0012,23.1615,23.1724
+Germany,phone,1,141,0.0012,23.1615,23.1849
+Germany,abbott,1,109,0.0011,23.1615,23.1976
+Germany,ferromatik,1,48,0.0011,23.1615,23.1641
+Germany,hobby,1,74,0.001,23.1615,23.1665
+Germany,darmstadter,1,72,0.001,23.1615,23.178
+Germany,ericsson,1,65,0.001,23.1615,23.1862
+Germany,sudzucker,1,31,0.001,23.1615,23.1718
+Germany,invista,1,87,0.001,23.1615,23.166
+Germany,qiagen,1,104,0.001,23.1615,23.173
+Germany,johnson,1,69,0.0009,23.1615,23.1776
+Germany,schumag,1,116,0.0009,23.1615,23.187
+Germany,reckitt,1,84,0.0009,23.1615,23.1661
+Germany,nintendo,1,67,0.0009,23.1615,23.1709
+Germany,allessa,1,86,0.0008,23.1615,23.1868
+Germany,mazda,1,97,0.0008,23.1615,23.1695
+Germany,leica,1,35,0.0006,23.1615,23.1699
+Germany,hitachi,1,103,0.0006,23.1615,23.1932
+Germany,end,1,138,0.0005,23.1615,23.1717
+Germany,reuss-seifert,1,39,0.0005,23.1615,23.1889
+Germany,hp pelzer,1,88,0.0005,23.1615,23.1739
+Germany,aleo,1,3,0.0004,23.1615,23.1772
+Germany,abm,1,49,0.0003,23.1615,23.1805
+Germany,ratiopharm,1,57,0.0003,23.1615,23.1673
+Germany,jahnel-kestermann,1,85,0.0003,23.1615,23.1797
+Germany,siempelkamp,1,53,0.0002,23.1615,23.1734
+Hungary,nokia,2,19 20,0.333,8.3244,7.3347
+Hungary,electrolux,2,14 25,0.1821,8.3244,7.5053
+Hungary,lear,2,21 22,0.1138,8.3244,8.3299
+Hungary,ge,1,32,0.064,8.3244,7.9589
+Hungary,michelin,1,36,0.0553,8.3244,8.1572
+Hungary,denso,1,28,0.0416,8.3244,8.4522
+Hungary,levi,1,30,0.0333,8.3244,8.3693
+Hungary,flextronics,1,26,0.0282,8.3244,8.5511
+Hungary,henkel,1,24,0.0277,8.3244,8.3878
+Hungary,sony,1,29,0.0269,8.3244,8.4195
+Hungary,ibm,1,39,0.0263,8.3244,8.368
+Hungary,mol,1,11,0.0178,8.3244,8.5987
+Hungary,digital,1,33,0.0168,8.3244,8.5055
+Hungary,isd,2,23 31,0.0139,8.3244,8.4618
+Hungary,saga,1,37,0.0127,8.3244,8.4555
+Hungary,car-o-line,1,40,0.0065,8.3244,8.4164
+Hungary,syncreon,1,43,0.0,8.3244,8.5647
+Hungary,linamar,1,44,0.0,8.3244,8.76
+Ireland,argos,1,2,0.1235,16.8764,16.1378
+Ireland,waterford,1,41,0.1039,16.8764,16.2569
+Ireland,irish,2,8 14,0.1036,16.8764,16.7108
+Ireland,cardinal,1,36,0.0901,16.8764,16.0836
+Ireland,vmware,1,39,0.061,16.8764,16.7217
+Ireland,hospira,1,26,0.0607,16.8764,17.24
+Ireland,novartis,1,37,0.0531,16.8764,16.955
+Ireland,littelfuse,1,22,0.053,16.8764,16.2889
+Ireland,c&c,2,12 13,0.0515,16.8764,16.6558
+Ireland,paypal,2,34 35,0.0513,16.8764,17.514
+Ireland,meta,2,32 33,0.0417,16.8764,18.3047
+Ireland,cartamundi,1,31,0.0383,16.8764,16.796
+Ireland,allergan,1,25,0.0343,16.8764,17.1864
+Ireland,analog,1,24,0.0274,16.8764,16.7761
+Ireland,hasbro,1,27,0.0266,16.8764,16.7642
+Ireland,quantum,1,23,0.0206,16.8764,17.1883
+Ireland,blizzard,1,38,0.0182,16.8764,16.9004
+Ireland,american,1,28,0.0172,16.8764,17.1403
+Ireland,alkermes,1,30,0.0159,16.8764,16.9247
+Ireland,twitter,1,29,0.0079,16.8764,17.0873
+Israel,telrad,3,17 18 33,0.4014,12.4625,8.3719
+Israel,shufersal,5,26 27 28 29 36,0.1922,12.4625,13.3638
+Israel,icl,2,7 13,0.1558,12.4625,11.1402
+Israel,makhteshim,1,14,0.097,12.4625,11.6069
+Israel,blue,1,16,0.0548,12.4625,12.2447
+Israel,alvarion,4,21 22 23 24,0.0299,12.4625,13.5617
+Israel,strauss,2,32 39,0.024,12.4625,12.745
+Israel,isracard,1,31,0.0128,12.4625,12.5879
+Israel,pagaya,2,6 19,0.0102,12.4625,12.8881
+Israel,solaredge,1,25,0.0102,12.4625,15.3729
+Israel,vocaltec,1,20,0.005,12.4625,12.6477
+Israel,fiverr,1,5,0.0046,12.4625,12.8952
+Israel,yenot,1,30,0.0022,12.4625,13.0288
+Italy,ibm,2,73 79,0.2383,27.3104,27.108
+Italy,sky,1,71,0.1157,27.3104,26.4394
+Italy,sanofi,1,72,0.1076,27.3104,26.2532
+Italy,ericsson,2,68 69,0.0983,27.3104,28.2944
+Italy,pfizer,1,74,0.0781,27.3104,26.6213
+Italy,astrazeneca,2,77 78,0.0775,27.3104,26.7761
+Italy,natuzzi,3,60 64 65,0.0761,27.3104,28.3367
+Italy,rcs,1,55,0.052,27.3104,28.2841
+Italy,msd,1,75,0.049,27.3104,26.6998
+Italy,gruppo,1,51,0.0392,27.3104,27.0129
+Italy,italiaonline,1,50,0.034,27.3104,27.2652
+Italy,gabetti,1,67,0.0162,27.3104,27.809
+Italy,geox,1,3,0.008,27.3104,27.5657
+Italy,bialetti,1,66,0.0054,27.3104,27.6013
+Italy,pininfarina,1,52,0.0046,27.3104,27.6491
+Japan,renesas,6,92 95 96 100 119 155,0.1213,18.8008,19.0768
+Japan,fujitsu,4,26 31 43 101,0.0994,18.8008,18.3254
+Japan,mitsubishi electric,1,1,0.0735,18.8008,18.2335
+Japan,sharp,2,71 120,0.0419,18.8008,19.1391
+Japan,japan tobacco,1,102,0.0401,18.8008,18.353
+Japan,ricoh,2,142 183,0.03,18.8008,18.8349
+Japan,mitsubishi chemical,1,2,0.0183,18.8008,18.6838
+Japan,jx,1,156,0.0173,18.8008,18.711
+Japan,shiseido,2,4 18,0.0173,18.8008,18.7859
+Japan,yokogawa,3,94 149 163,0.0171,18.8008,18.7556
+Japan,nippon express,2,6 103,0.0162,18.8008,18.7178
+Japan,nec,1,49,0.0154,18.8008,18.9007
+Japan,japan display,3,3 32 57,0.0151,18.8008,19.083
+Japan,sumco,2,123 160,0.0145,18.8008,18.747
+Japan,familymart,1,33,0.0141,18.8008,18.7188
+Japan,mitsubishi tanabe,2,73 216,0.0137,18.8008,18.6946
+Japan,taisho,2,19 50,0.013,18.8008,18.8418
+Japan,nikon,1,62,0.013,18.8008,18.7605
+Japan,oki,1,157,0.0123,18.8008,18.7502
+Japan,hitachi chemical,1,93,0.0115,18.8008,18.8084
+Japan,astellas,1,196,0.0105,18.8008,18.7279
+Japan,yachiyo,1,219,0.01,18.8008,18.7503
+Japan,kyowa,2,9 39,0.0094,18.8008,18.7536
+Japan,yamaha,1,158,0.0092,18.8008,18.7943
+Japan,toshiba,2,36 51,0.0091,18.8008,18.8509
+Japan,suzuken,3,56 58 122,0.0091,18.8008,18.8613
+Japan,eisai,2,52 106,0.0089,18.8008,18.7489
+Japan,chugai,2,20 42,0.0083,18.8008,18.7422
+Japan,noritz,1,34,0.0082,18.8008,18.7883
+Japan,sanyo,3,53 65 111,0.0081,18.8008,18.7845
+Japan,mazda,1,5,0.0079,18.8008,18.7405
+Japan,coca-cola,1,194,0.0078,18.8008,18.8237
+Japan,dainippon,1,64,0.0067,18.8008,18.7271
+Japan,toyo,1,72,0.0067,18.8008,18.803
+Japan,promise,1,209,0.0067,18.8008,18.8488
+Japan,japan radio,2,7 218,0.0064,18.8008,18.8469
+Japan,nh,1,175,0.006,18.8008,18.726
+Japan,casio,2,44 184,0.006,18.8008,18.8112
+Japan,paltac,1,147,0.006,18.8008,18.7495
+Japan,victor,3,159 164 171,0.0056,18.8008,18.9109
+Japan,hitachi construction,1,76,0.0055,18.8008,18.785
+Japan,fujikura,2,29 176,0.0055,18.8008,18.7868
+Japan,ntn,1,104,0.0052,18.8008,18.7753
+Japan,keihin,1,78,0.005,18.8008,18.7795
+Japan,new,1,221,0.0048,18.8008,18.7809
+Japan,mediceo,1,212,0.0048,18.8008,18.7569
+Japan,kadokawa,1,83,0.0048,18.8008,18.7526
+Japan,ushio,2,10 70,0.0045,18.8008,18.7784
+Japan,asics,1,79,0.0045,18.8008,18.7773
+Japan,shionogi,1,21,0.0044,18.8008,18.7719
+Japan,mitsubishi ufj,1,222,0.0044,18.8008,18.7671
+Japan,sanden,3,8 41 67,0.0042,18.8008,18.854
+Japan,ulvac,1,121,0.0041,18.8008,18.8823
+Japan,asatsu-dk,2,118 165,0.004,18.8008,18.7677
+Japan,ajinomoto,1,45,0.004,18.8008,18.7507
+Japan,taiyo yuden,1,146,0.004,18.8008,18.8007
+Japan,futaba,2,25 112,0.004,18.8008,18.7844
+Japan,mitsumi,1,130,0.0039,18.8008,18.7688
+Japan,aderans,1,145,0.0038,18.8008,18.8131
+Japan,sumitomo pharma,1,13,0.0038,18.8008,18.838
+Japan,matsuya,2,99 173,0.0037,18.8008,18.7939
+Japan,torii,1,40,0.0036,18.8008,18.7827
+Japan,showa,1,107,0.0036,18.8008,18.8015
+Japan,citizen,1,105,0.0035,18.8008,18.8055
+Japan,tis,1,143,0.0033,18.8008,18.831
+Japan,nissha,1,144,0.0032,18.8008,18.8278
+Japan,nisshinbo,1,180,0.0032,18.8008,18.841
+Japan,ito,1,178,0.003,18.8008,18.7953
+Japan,seiko,1,124,0.003,18.8008,18.8379
+Japan,wacoal,2,22 30,0.003,18.8008,18.8106
+Japan,dentsu,2,91 203,0.003,18.8008,18.775
+Japan,senshukai,2,54 60,0.0029,18.8008,18.8073
+Japan,lixil,1,35,0.0028,18.8008,18.8371
+Japan,tohoku,2,16 182,0.0027,18.8008,18.7791
+Japan,jvc,1,108,0.0027,18.8008,18.8158
+Japan,alpen,1,38,0.0026,18.8008,18.8147
+Japan,csk,1,213,0.0026,18.8008,18.8505
+Japan,rohm,1,131,0.0025,18.8008,18.792
+Japan,showa denko,1,172,0.0023,18.8008,18.8127
+Japan,onward,1,37,0.0022,18.8008,18.833
+Japan,aiful,1,127,0.0022,18.8008,18.8213
+Japan,heiwa,1,28,0.0022,18.8008,18.806
+Japan,t-gaia,1,14,0.0021,18.8008,18.8039
+Japan,hakuhodo,1,197,0.0021,18.8008,18.7796
+Japan,iwatsu,2,66 186,0.002,18.8008,18.8282
+Japan,kyodo,1,161,0.0019,18.8008,18.8196
+Japan,medipal,1,210,0.0018,18.8008,18.7845
+Japan,mitsubishi paper,1,98,0.0017,18.8008,18.7958
+Japan,komori,1,129,0.0017,18.8008,18.8178
+Japan,juki,1,109,0.0017,18.8008,18.8278
+Japan,f-tech,1,113,0.0016,18.8008,18.8078
+Japan,sanken,1,61,0.0016,18.8008,18.7934
+Japan,nihon kohden,1,179,0.0016,18.8008,18.798
+Japan,micronics,1,132,0.0016,18.8008,18.8095
+Japan,itoki,1,151,0.0016,18.8008,18.8016
+Japan,kintetsu,1,220,0.0015,18.8008,18.8039
+Japan,yamanaka,1,137,0.0015,18.8008,18.7985
+Japan,kawasumi,1,55,0.0015,18.8008,18.7963
+Japan,sumitomo bakelite,1,88,0.0015,18.8008,18.7961
+Japan,nippon paint,1,27,0.0015,18.8008,18.8213
+Japan,tsi,1,75,0.0014,18.8008,18.8687
+Japan,roland,1,140,0.0013,18.8008,18.796
+Japan,cmk,1,82,0.0013,18.8008,18.8201
+Japan,nippon cmk,1,128,0.0013,18.8008,18.8313
+Japan,ando,1,208,0.0012,18.8008,18.8083
+Japan,nippon avionics,1,134,0.0012,18.8008,18.8126
+Japan,maruzen,1,150,0.0011,18.8008,18.8106
+Japan,nifco,1,89,0.0011,18.8008,18.8012
+Japan,taiyo nippon,1,201,0.0011,18.8008,18.7966
+Japan,imasen,1,24,0.001,18.8008,18.8087
+Japan,sasebo,1,115,0.001,18.8008,18.8172
+Japan,kinki,1,174,0.001,18.8008,18.816
+Japan,aska,1,166,0.001,18.8008,18.802
+Japan,punch,1,23,0.001,18.8008,18.8196
+Japan,tokyo,1,136,0.0009,18.8008,18.8121
+Japan,takagi,1,97,0.0009,18.8008,18.8205
+Japan,j,1,80,0.0009,18.8008,18.841
+Japan,saxa,1,87,0.0009,18.8008,18.8086
+Japan,tanaka,1,68,0.0009,18.8008,18.8131
+Japan,access,1,148,0.0009,18.8008,18.8212
+Japan,nissen,1,85,0.0009,18.8008,18.8109
+Japan,takara,1,116,0.0008,18.8008,18.81
+Japan,shibaura,1,133,0.0008,18.8008,18.8217
+Japan,smk,1,11,0.0008,18.8008,18.8071
+Japan,toko,1,177,0.0008,18.8008,18.8046
+Japan,sanix,3,63 74 198,0.0008,18.8008,19.0087
+Japan,information,1,141,0.0008,18.8008,18.8052
+Japan,hazama,1,211,0.0007,18.8008,18.8113
+Japan,imagica,1,189,0.0007,18.8008,18.8039
+Japan,olympus,1,139,0.0007,18.8008,18.8078
+Japan,ahresty,1,15,0.0007,18.8008,18.8162
+Japan,nihon dempa,1,47,0.0007,18.8008,18.8111
+Japan,three,1,59,0.0007,18.8008,18.819
+Japan,sinanen,1,181,0.0007,18.8008,18.8025
+Japan,takihyo,1,192,0.0007,18.8008,18.8055
+Japan,univance,1,84,0.0006,18.8008,18.818
+Japan,topcon,1,153,0.0006,18.8008,18.8122
+Japan,toa,1,185,0.0006,18.8008,18.8096
+Japan,i-o,1,117,0.0006,18.8008,18.8119
+Japan,dexerials,1,69,0.0006,18.8008,18.8157
+Japan,ikegami,1,152,0.0005,18.8008,18.8132
+Japan,suncall,1,17,0.0005,18.8008,18.8114
+Japan,gree,1,114,0.0005,18.8008,18.8283
+Japan,megane,1,126,0.0005,18.8008,18.8739
+Japan,kenwood,1,215,0.0005,18.8008,18.8084
+Japan,marujun,1,86,0.0004,18.8008,18.8175
+Japan,sanko,1,205,0.0004,18.8008,18.8098
+Japan,usen,1,170,0.0004,18.8008,18.8564
+Japan,onkyo,2,195 199,0.0004,18.8008,18.8281
+Japan,dydo,1,188,0.0004,18.8008,18.8025
+Japan,teac,1,207,0.0004,18.8008,18.8109
+Japan,kyoden,1,48,0.0004,18.8008,18.8173
+Japan,fujisash,1,162,0.0003,18.8008,18.8426
+Japan,jeans,1,167,0.0003,18.8008,18.8148
+Japan,takakyu,1,190,0.0003,18.8008,18.8127
+Japan,swcc,1,202,0.0003,18.8008,18.8089
+Japan,npc,1,135,0.0003,18.8008,18.8248
+Japan,nakayama,1,138,0.0003,18.8008,18.8159
+Japan,sanno,1,154,0.0003,18.8008,18.8179
+Japan,fuji,1,169,0.0002,18.8008,18.8148
+Japan,tateru,1,46,0.0002,18.8008,18.8207
+Japan,ichikoh,1,206,0.0002,18.8008,18.8136
+Japan,sodick,1,168,0.0002,18.8008,18.8154
+Japan,asanuma,1,204,0.0002,18.8008,18.8133
+Japan,nikko,1,90,0.0002,18.8008,18.8168
+Japan,tsudakoma,1,193,0.0002,18.8008,18.8054
+Japan,fullcast,1,214,0.0002,18.8008,18.8342
+Japan,autobacs,1,191,0.0002,18.8008,18.8007
+Japan,gumi,1,200,0.0001,18.8008,18.8101
+Lithuania,alytaus,1,8,0.5298,2.554,1.6058
+Lithuania,vilniaus,1,7,0.2769,2.554,3.2654
+Lithuania,snaige,1,5,0.1932,2.554,3.0009
+Netherlands,philip,1,21,0.3244,24.1753,19.4413
+Netherlands,telegraaf,3,13 26 28,0.1515,24.1753,24.6848
+Netherlands,tata,1,32,0.0855,24.1753,26.194
+Netherlands,ibm,1,36,0.0779,24.1753,24.0418
+Netherlands,gti,1,25,0.0611,24.1753,25.237
+Netherlands,apollo,1,23,0.0594,24.1753,24.3202
+Netherlands,van,1,11,0.0563,24.1753,24.0653
+Netherlands,royal,2,12 27,0.0478,24.1753,23.9537
+Netherlands,jumbo,1,1,0.0341,24.1753,24.4649
+Netherlands,heijmans,1,29,0.0222,24.1753,24.2707
+Netherlands,dpx,1,24,0.0211,24.1753,23.9936
+Netherlands,tronox,1,22,0.0182,24.1753,24.499
+Netherlands,westlake,1,30,0.0171,24.1753,24.4951
+Netherlands,boskalis,1,34,0.0108,24.1753,24.294
+Netherlands,be,1,35,0.0098,24.1753,24.1927
+Netherlands,wehkamp,1,31,0.003,24.1753,24.4306
+Norway,statoil,1,22,0.4711,5.5763,3.5837
+Norway,onesubsea,1,24,0.078,5.5763,5.3121
+Norway,elkjp,1,8,0.0759,5.5763,5.4699
+Norway,nortura,1,16,0.0684,5.5763,5.4585
+Norway,a,1,23,0.0679,5.5763,5.2999
+Norway,aibel,2,25 31,0.0674,5.5763,6.1743
+Norway,transocean,1,10,0.0434,5.5763,5.4708
+Norway,tv,1,19,0.0423,5.5763,5.4969
+Norway,oneco,1,6,0.0311,5.5763,5.5366
+Norway,ge,1,4,0.0244,5.5763,5.5294
+Norway,bremnes,1,11,0.0225,5.5763,5.5397
+Norway,jtul,1,15,0.0046,5.5763,5.6415
+Norway,eltel,1,3,0.003,5.5763,5.7443
+Norway,tesla,1,7,0.0,5.5763,5.7142
+Norway,ekornes,1,9,0.0,5.5763,5.7522
+Norway,easee,1,12,0.0,5.5763,5.7029
+Norway,cba,1,13,0.0,5.5763,5.6824
+Norway,days,1,14,0.0,5.5763,5.8591
+Norway,kolonial.no,1,17,0.0,5.5763,5.6675
+Norway,chc,1,18,0.0,5.5763,5.6675
+Norway,dolphin,3,20 21 30,0.0,5.5763,6.0748
+Norway,saga,1,26,0.0,5.5763,5.6861
+Norway,ess,1,27,0.0,5.5763,5.6861
+Norway,cosl,1,28,0.0,5.5763,5.7896
+Norway,havyard,1,29,0.0,5.5763,5.6675
+Poland,forte,2,3 42,0.4956,7.3885,5.0908
+Poland,eurocash,1,45,0.2129,7.3885,7.494
+Poland,rafako,2,9 35,0.0928,7.3885,7.8704
+Poland,agora,2,8 34,0.0763,7.3885,7.7882
+Poland,geofizyka,1,30,0.0546,7.3885,7.5961
+Poland,wirtualna,1,29,0.0273,7.3885,7.632
+Poland,pkn,1,47,0.0258,7.3885,7.7683
+Poland,trakcja,1,10,0.0147,7.3885,7.4577
+Portugal,general,1,21,0.2215,17.5222,15.7588
+Portugal,johnson,1,22,0.1297,17.5222,17.3811
+Portugal,delphi,3,25 32 33,0.1199,17.5222,19.8513
+Portugal,leoni,1,26,0.1138,17.5222,16.9975
+Portugal,yazaki,2,27 24,0.1107,17.5222,17.5144
+Portugal,alcoa,1,23,0.0909,17.5222,17.0098
+Portugal,vanpro,1,28,0.0533,17.5222,17.7258
+Portugal,corticeira,1,14,0.0364,17.5222,17.3688
+Portugal,estoril,1,10,0.0345,17.5222,17.2468
+Portugal,tyco,1,35,0.0236,17.5222,17.3842
+Portugal,vista,1,20,0.0211,17.5222,17.9532
+Portugal,siemens,1,29,0.0207,17.5222,17.7272
+Portugal,kemet,1,30,0.014,17.5222,17.597
+Portugal,nokia,1,31,0.0099,17.5222,17.7109
+Portugal,bosch,1,34,0.0,17.5222,17.831
+South Korea,lg,3,31 32 35,0.2887,16.2697,16.3
+South Korea,gm,1,40,0.2088,16.2697,14.8848
+South Korea,hyundai,2,41 42,0.1761,16.2697,16.1904
+South Korea,doosan,1,43,0.0838,16.2697,16.0956
+South Korea,ncsoft,2,33 34,0.0419,16.2697,16.3507
+South Korea,nokia,1,48,0.0417,16.2697,16.1465
+South Korea,samsung,1,47,0.0401,16.2697,16.8595
+South Korea,renault,1,46,0.0257,16.2697,16.5012
+South Korea,hydis,1,37,0.0255,16.2697,16.0537
+South Korea,kolon,1,44,0.0216,16.2697,16.2612
+South Korea,motorola,1,50,0.0171,16.2697,16.3936
+South Korea,magnachip,2,29 30,0.008,16.2697,16.5639
+South Korea,krafton,1,49,0.0073,16.2697,16.2777
+South Korea,ildong,1,45,0.0051,16.2697,16.3704
+South Korea,sk communications,1,36,0.0046,16.2697,16.3967
+South Korea,neowiz,1,38,0.0038,16.2697,16.5322
+Spain,el,2,19 20,0.3432,40.1619,35.7376
+Spain,altadis,1,94,0.2061,40.1619,36.1833
+Spain,indra,1,21,0.1469,40.1619,43.3852
+Spain,repsol,1,26,0.0737,40.1619,38.9015
+Spain,ohl,2,16 17,0.0573,40.1619,40.0797
+Spain,ercros,3,11 43 46,0.0466,40.1619,41.6245
+Spain,acerinox,1,10,0.0388,40.1619,39.7352
+Spain,tavex,1,53,0.0287,40.1619,40.5697
+Spain,cementos,2,35 37,0.0168,40.1619,40.7207
+Spain,vueling,1,93,0.0096,40.1619,40.8593
+Spain,mediaset,1,92,0.008,40.1619,40.5209
+Spain,adolfo,2,86 87,0.0077,40.1619,40.7268
+Spain,duro,2,7 88,0.0074,40.1619,40.8225
+Spain,dogi,1,45,0.005,40.1619,40.6231
+Spain,solaria,1,33,0.0043,40.1619,41.1497
+Sweden,ericsson,6,2 13 26 39 40 41,0.6025,13.8333,8.8753
+Sweden,volvo,4,1 4 12 42,0.1895,13.8333,15.1294
+Sweden,sony,2,24 28,0.0656,13.8333,13.4642
+Sweden,scania,1,3,0.0338,13.8333,13.8928
+Sweden,klarna,1,45,0.0263,13.8333,13.9639
+Sweden,spotify,1,46,0.0192,13.8333,13.8947
+Sweden,findus,1,27,0.0133,13.8333,13.9672
+Sweden,nibe,1,5,0.0095,13.8333,13.9417
+Sweden,holmen,2,29 30,0.0078,13.8333,14.0169
+Sweden,sharkmob,1,7,0.0057,13.8333,13.8598
+Sweden,polestar,1,33,0.0047,13.8333,13.9453
+Sweden,eberspacher,2,23 43,0.0037,13.8333,14.1337
+Sweden,sesol,1,9,0.0034,13.8333,13.8809
+Sweden,stampen,1,20,0.0026,13.8333,13.9151
+Sweden,daniel,1,21,0.0022,13.8333,13.8876
+Sweden,lindbacks,1,22,0.002,13.8333,13.8904
+Sweden,vaderstad,1,10,0.0018,13.8333,13.9101
+Sweden,gkn,1,35,0.0018,13.8333,13.9094
+Sweden,hjaltevadshus,1,37,0.0015,13.8333,13.8827
+Sweden,svenska,1,17,0.0011,13.8333,13.9523
+Sweden,elitfonster,1,16,0.001,13.8333,13.9357
+Sweden,foundever,1,36,0.0007,13.8333,13.9655
+Sweden,vedum,2,11 15,0.0003,13.8333,13.9702
+Sweden,jm,3,6 14 31,0.0,13.8333,14.2971
+Switzerland,afg,1,8,0.2101,3.7321,3.3338
+Switzerland,tamedia,1,1,0.1776,3.7321,3.3138
+Switzerland,tornos,3,18 19 20,0.1719,3.7321,4.0637
+Switzerland,vetropack,1,3,0.1446,3.7321,3.3577
+Switzerland,idorsia,2,5 14,0.1188,3.7321,3.9379
+Switzerland,huber+suhner,1,17,0.055,3.7321,4.0544
+Switzerland,meyer,1,11,0.0491,3.7321,3.7212
+Switzerland,nzz,1,12,0.0446,3.7321,3.6994
+Switzerland,jelmoli,1,16,0.0285,3.7321,4.2385
+Taiwan,hannstouch,1,24,0.1356,5.1999,4.8076
+Taiwan,htc,1,13,0.1155,5.1999,5.4922
+Taiwan,tatung,1,20,0.1119,5.1999,4.8215
+Taiwan,tai,1,3,0.108,5.1999,4.7485
+Taiwan,chung,1,11,0.1052,5.1999,5.2415
+Taiwan,united,2,22 23,0.0948,5.1999,5.2225
+Taiwan,motech,1,4,0.0744,5.1999,5.3436
+Taiwan,chingteng,1,14,0.061,5.1999,5.0769
+Taiwan,chunghwa picture,1,18,0.0536,5.1999,5.218
+Taiwan,nien,1,2,0.0358,5.1999,5.3626
+Taiwan,dynamic,1,15,0.0191,5.1999,5.3438
+Taiwan,career,1,16,0.0173,5.1999,5.3623
+Taiwan,nanya,1,19,0.0155,5.1999,5.2329
+Taiwan,tian,1,8,0.0136,5.1999,5.4045
+Taiwan,leofoo,1,17,0.0134,5.1999,5.3046
+Taiwan,jing,1,21,0.0129,5.1999,5.2409
+Taiwan,panram,1,9,0.0126,5.1999,5.2278
+United Kingdom,rolls-royce,1,122,0.1131,11.1376,11.1532
+United Kingdom,sainsbury's,2,2 125,0.1124,11.1376,11.3715
+United Kingdom,ford,1,10,0.0967,11.1376,10.3477
+United Kingdom,peugeot,2,107 113,0.0842,11.1376,10.7527
+United Kingdom,tata,1,11,0.0484,11.1376,11.1067
+United Kingdom,bombardier,3,24 43 80,0.0313,11.1376,11.0855
+United Kingdom,jti,1,61,0.0278,11.1376,10.9839
+United Kingdom,bosch,2,17 83,0.0239,11.1376,11.0593
+United Kingdom,massey,1,120,0.0234,11.1376,11.0571
+United Kingdom,goodyear,2,48 108,0.021,11.1376,11.1097
+United Kingdom,marks,1,127,0.0204,11.1376,11.0369
+United Kingdom,p&o,1,7,0.0187,11.1376,11.0714
+United Kingdom,indesit,2,96 102,0.0168,11.1376,11.1366
+United Kingdom,birds,1,104,0.0133,11.1376,11.0777
+United Kingdom,solectron,1,149,0.0119,11.1376,11.1444
+United Kingdom,asda,1,154,0.0113,11.1376,11.098
+United Kingdom,freescale,1,97,0.0098,11.1376,11.1744
+United Kingdom,jaguar,1,1,0.0097,11.1376,11.1173
+United Kingdom,ciba,1,152,0.0095,11.1376,11.0865
+United Kingdom,kraft,1,151,0.0091,11.1376,11.0939
+United Kingdom,vion,1,67,0.0089,11.1376,11.3541
+United Kingdom,mcbride,2,31 60,0.0088,11.1376,11.1338
+United Kingdom,colgate-palmolive,1,115,0.0088,11.1376,11.1125
+United Kingdom,petroineos,1,5,0.0088,11.1376,11.1127
+United Kingdom,novelis,1,86,0.0087,11.1376,11.1203
+United Kingdom,outokumpu,1,114,0.0086,11.1376,11.1635
+United Kingdom,kier,1,12,0.0085,11.1376,11.1617
+United Kingdom,agustawestland,1,79,0.0078,11.1376,11.119
+United Kingdom,exide,1,91,0.0073,11.1376,11.1269
+United Kingdom,dr,1,119,0.0071,11.1376,11.2546
+United Kingdom,novartis,1,21,0.0071,11.1376,11.131
+United Kingdom,matsushita,1,118,0.007,11.1376,11.1688
+United Kingdom,international,1,90,0.007,11.1376,11.1236
+United Kingdom,alcan,1,75,0.0068,11.1376,11.1554
+United Kingdom,m-real,1,112,0.0068,11.1376,11.1107
+United Kingdom,honda,2,58 66,0.0068,11.1376,11.2764
+United Kingdom,mahle,3,18 22 54,0.0068,11.1376,11.1461
+United Kingdom,celanese,1,81,0.0067,11.1376,11.1262
+United Kingdom,sogefi,2,68 77,0.0061,11.1376,11.1441
+United Kingdom,celestica,1,109,0.0058,11.1376,11.1449
+United Kingdom,young's,1,28,0.0057,11.1376,11.1563
+United Kingdom,sony,1,150,0.0055,11.1376,11.1951
+United Kingdom,alcoa,2,82 111,0.0052,11.1376,11.1702
+United Kingdom,schaeffler,1,26,0.0049,11.1376,11.1226
+United Kingdom,onesubsea,1,45,0.0046,11.1376,11.1961
+United Kingdom,hella,1,110,0.0038,11.1376,11.1774
+United Kingdom,fg,1,71,0.0037,11.1376,11.2357
+United Kingdom,hoover,1,87,0.0037,11.1376,11.1576
+United Kingdom,harland,1,153,0.0036,11.1376,11.1454
+United Kingdom,devro,1,63,0.0035,11.1376,11.1208
+United Kingdom,w.,1,51,0.0034,11.1376,11.1211
+United Kingdom,horizon,1,13,0.0034,11.1376,11.1561
+United Kingdom,sonae,1,72,0.0034,11.1376,11.1403
+United Kingdom,seagate,1,44,0.0033,11.1376,11.1593
+United Kingdom,carron,1,39,0.0033,11.1376,11.1394
+United Kingdom,heinz,1,64,0.0033,11.1376,11.1377
+United Kingdom,cleveland,2,27 130,0.0032,11.1376,11.1741
+United Kingdom,panasonic,1,74,0.0032,11.1376,11.1322
+United Kingdom,velux,1,55,0.003,11.1376,11.1367
+United Kingdom,eastman,1,49,0.003,11.1376,11.1323
+United Kingdom,turner,1,56,0.0028,11.1376,11.1433
+United Kingdom,armstrong,1,84,0.0027,11.1376,11.1371
+United Kingdom,jabil,1,35,0.0027,11.1376,11.1552
+United Kingdom,edc,1,95,0.0026,11.1376,11.156
+United Kingdom,skretting,1,30,0.0024,11.1376,11.1292
+United Kingdom,flexsys,1,99,0.0024,11.1376,11.1407
+United Kingdom,cooper,2,23 135,0.0024,11.1376,11.1992
+United Kingdom,harman,1,147,0.0023,11.1376,11.1512
+United Kingdom,west,1,85,0.0022,11.1376,11.153
+United Kingdom,taylor,1,121,0.0021,11.1376,11.1328
+United Kingdom,mabey,1,59,0.002,11.1376,11.1756
+United Kingdom,sappi,1,101,0.0019,11.1376,11.1378
+United Kingdom,general,1,138,0.0018,11.1376,11.1658
+United Kingdom,icelandic,1,62,0.0016,11.1376,11.165
+United Kingdom,betafence,1,47,0.0015,11.1376,11.1431
+United Kingdom,tulip,1,144,0.0014,11.1376,11.2005
+United Kingdom,nsk,1,148,0.0014,11.1376,11.151
+United Kingdom,parragon,1,32,0.0014,11.1376,11.1478
+United Kingdom,e2v,1,94,0.0013,11.1376,11.1518
+United Kingdom,caterpillar,1,139,0.0013,11.1376,11.1637
+United Kingdom,polaroid,1,40,0.0013,11.1376,11.1428
+United Kingdom,strathaird,1,89,0.0013,11.1376,11.1789
+United Kingdom,colep,1,93,0.0013,11.1376,11.1507
+United Kingdom,gemini,1,29,0.0012,11.1376,11.1462
+United Kingdom,kongsberg,1,78,0.0011,11.1376,11.1499
+United Kingdom,alan,1,33,0.0011,11.1376,11.1613
+United Kingdom,prestoplan,1,57,0.0011,11.1376,11.1557
+United Kingdom,car,1,140,0.001,11.1376,11.1592
+United Kingdom,yuasa,1,117,0.001,11.1376,11.1669
+United Kingdom,food,1,134,0.0009,11.1376,11.1789
+United Kingdom,partylite,1,50,0.0009,11.1376,11.1501
+United Kingdom,monckton,1,136,0.0009,11.1376,11.1495
+United Kingdom,musashi,1,92,0.0008,11.1376,11.1508
+United Kingdom,clays,1,36,0.0007,11.1376,11.1515
+United Kingdom,vivergo,1,25,0.0007,11.1376,11.1468
+United Kingdom,perkins,1,132,0.0007,11.1376,11.2125
+United Kingdom,murata,1,116,0.0006,11.1376,11.1524
+United Kingdom,giles,1,34,0.0005,11.1376,11.1714
+United Kingdom,sheffield,1,42,0.0005,11.1376,11.1504
+United Kingdom,danfoss,1,19,0.0005,11.1376,11.1507
+United Kingdom,aston labs,1,41,0.0005,11.1376,11.169
+United Kingdom,xaar,1,65,0.0004,11.1376,11.1624
+United Kingdom,avx,1,142,0.0003,11.1376,11.1575
+United Kingdom,marine,1,145,0.0003,11.1376,11.1528
+United Kingdom,iac,1,133,0.0003,11.1376,11.153
+United Kingdom,agco,1,143,0.0002,11.1376,11.1538
+United States,ups,1,15,0.1404,4.8255,4.8089
+United States,cvs,2,30 42,0.1077,4.8255,4.6678
+United States,disney,1,47,0.055,4.8255,4.8964
+United States,target,2,26 70,0.0492,4.8255,4.7128
+United States,boeing,1,216,0.04,4.8255,4.8265
+United States,whole,1,228,0.036,4.8255,4.7214
+United States,seaworld,3,60 64 77,0.0202,4.8255,4.7735
+United States,gap,2,31 146,0.0198,4.8255,4.8414
+United States,campbell,1,71,0.018,4.8255,4.7607
+United States,mohegan,2,90 102,0.0172,4.8255,4.7805
+United States,a&b,1,63,0.015,4.8255,4.7845
+United States,nyt,1,201,0.0143,4.8255,4.7816
+United States,starbucks,1,28,0.0136,4.8255,4.8554
+United States,lee,1,236,0.0135,4.8255,4.7665
+United States,chesapeake,1,84,0.0134,4.8255,4.803
+United States,flowers,1,61,0.0129,4.8255,4.7787
+United States,international,3,9 10 11,0.0124,4.8255,4.8351
+United States,verso,3,52 89 97,0.0122,4.8255,4.8253
+United States,newpage,2,129 154,0.0109,4.8255,4.8013
+United States,h&r,1,103,0.0095,4.8255,4.7983
+United States,southwest,1,1,0.0095,4.8255,4.863
+United States,kroger,1,27,0.0083,4.8255,4.8327
+United States,vertex,1,83,0.0081,4.8255,4.8037
+United States,j.c.,1,91,0.0079,4.8255,4.8349
+United States,grainger,1,109,0.0075,4.8255,4.8057
+United States,rite,1,48,0.0072,4.8255,4.8097
+United States,frito-lay,1,148,0.007,4.8255,4.81
+United States,dropbox,2,17 38,0.0063,4.8255,4.8437
+United States,buckeye,1,123,0.0063,4.8255,4.8073
+United States,lucid,2,19 32,0.0062,4.8255,4.8771
+United States,american woodmark,1,115,0.0061,4.8255,4.8244
+United States,domtar,2,101 124,0.0059,4.8255,4.8159
+United States,alcoa,1,159,0.0059,4.8255,4.8244
+United States,exelixis,3,18 79 100,0.0058,4.8255,4.8328
+United States,dendreon,1,231,0.0054,4.8255,4.8231
+United States,harley-davidson,1,125,0.0054,4.8255,4.8343
+United States,cit,1,164,0.0053,4.8255,4.8091
+United States,vacasa,3,24 25 33,0.0052,4.8255,4.917
+United States,payless,1,141,0.0052,4.8255,4.8243
+United States,tupperware,1,161,0.005,4.8255,4.8141
+United States,nektar,2,43 205,0.0048,4.8255,4.8354
+United States,mercury,4,6 22 23 41,0.0048,4.8255,4.8258
+United States,ip,1,34,0.0048,4.8255,4.8292
+United States,memc,1,122,0.0048,4.8255,4.8281
+United States,blend,5,218 219 220 221 222,0.0046,4.8255,4.8474
+United States,granite,1,244,0.0046,4.8255,4.8141
+United States,la-z-boy,1,204,0.0043,4.8255,4.8285
+United States,symmetricom,1,187,0.0042,4.8255,4.8122
+United States,robinhood,2,223 224,0.0041,4.8255,4.8584
+United States,eqt,1,49,0.0038,4.8255,4.8164
+United States,par,1,200,0.0038,4.8255,4.8162
+United States,maui,2,121 142,0.0038,4.8255,4.8228
+United States,ak,1,53,0.0038,4.8255,4.8182
+United States,meredith,1,113,0.0037,4.8255,4.8206
+United States,bon-ton,1,150,0.0036,4.8255,4.8292
+United States,southwestern,1,56,0.0035,4.8255,4.8183
+United States,pdl,2,209 243,0.0034,4.8255,4.8254
+United States,nps,1,145,0.0034,4.8255,4.8169
+United States,outfront,1,4,0.0032,4.8255,4.8155
+United States,ann,1,81,0.0032,4.8255,4.8147
+United States,kerr-mcgee,1,176,0.0031,4.8255,4.815
+United States,vallourec,1,217,0.0031,4.8255,4.8534
+United States,birds,1,149,0.0029,4.8255,4.8376
+United States,dollar thrifty,1,135,0.0029,4.8255,4.8305
+United States,hutchinson,1,95,0.0028,4.8255,4.8442
+United States,hewitt,1,163,0.0027,4.8255,4.8241
+United States,con-way,1,132,0.0027,4.8255,4.8817
+United States,amylin,1,110,0.0027,4.8255,4.8219
+United States,appleton,1,93,0.0027,4.8255,4.8281
+United States,pgt,1,106,0.0027,4.8255,4.8348
+United States,radioshack,1,242,0.0027,4.8255,4.8327
+United States,general,1,137,0.0026,4.8255,4.818
+United States,graftech,1,214,0.0026,4.8255,4.8199
+United States,cue,1,225,0.0026,4.8255,4.8471
+United States,solutia,1,130,0.0025,4.8255,4.8187
+United States,goodyear,1,237,0.0025,4.8255,4.8183
+United States,gencorp,1,78,0.0025,4.8255,4.8259
+United States,neurocrine,2,211 215,0.0025,4.8255,4.8242
+United States,omnicell,1,184,0.0025,4.8255,4.8302
+United States,vector,1,174,0.0024,4.8255,4.8357
+United States,superior,2,116 126,0.0024,4.8255,4.8561
+United States,upstart,1,35,0.0024,4.8255,4.8313
+United States,affirm,1,39,0.0024,4.8255,4.8378
+United States,zillow,1,72,0.0023,4.8255,4.831
+United States,j.crew,1,62,0.0022,4.8255,4.8217
+United States,sarepta,1,7,0.0022,4.8255,4.8384
+United States,redfin,1,5,0.0021,4.8255,4.8366
+United States,schnitzer,1,94,0.0021,4.8255,4.8295
+United States,polymer,2,193 203,0.0021,4.8255,4.8301
+United States,alberto-culver,2,194 195,0.002,4.8255,4.8284
+United States,chico's,1,74,0.002,4.8255,4.8271
+United States,zymogenetics,1,117,0.002,4.8255,4.8237
+United States,quanex,1,99,0.0019,4.8255,4.8256
+United States,usec,2,165 192,0.0019,4.8255,4.8279
+United States,halozyme,1,54,0.0018,4.8255,4.8242
+United States,united,1,119,0.0018,4.8255,4.8286
+United States,ehealth,2,57 75,0.0018,4.8255,4.8296
+United States,ingram,1,160,0.0018,4.8255,4.8444
+United States,immunogen,1,50,0.0017,4.8255,4.8276
+United States,sepracor,1,144,0.0017,4.8255,4.8315
+United States,dexcom,1,51,0.0016,4.8255,4.8343
+United States,standard,1,206,0.0016,4.8255,4.8296
+United States,dollar general,1,73,0.0016,4.8255,4.8299
+United States,wm,1,185,0.0016,4.8255,4.8261
+United States,carter's,1,29,0.0015,4.8255,4.8324
+United States,arena,2,68 118,0.0015,4.8255,4.8292
+United States,tween,1,127,0.0015,4.8255,4.8265
+United States,telex,1,166,0.0015,4.8255,4.8262
+United States,ceb,1,191,0.0015,4.8255,4.8258
+United States,editas,1,20,0.0014,4.8255,4.827
+United States,textron,1,58,0.0014,4.8255,4.8375
+United States,sleep,1,238,0.0014,4.8255,4.8423
+United States,c-cor,1,212,0.0014,4.8255,4.8292
+United States,lexicon,1,80,0.0013,4.8255,4.825
+United States,mannkind,1,98,0.0013,4.8255,4.8277
+United States,symyx,1,210,0.0013,4.8255,4.8251
+United States,aveo,1,87,0.0013,4.8255,4.826
+United States,spok,1,44,0.0012,4.8255,4.8278
+United States,worthington,1,136,0.0012,4.8255,4.8273
+United States,alico,1,3,0.0012,4.8255,4.8277
+United States,ironwood,1,12,0.0012,4.8255,4.8257
+United States,vor,1,8,0.0012,4.8255,4.8271
+United States,dte,1,76,0.0011,4.8255,4.8282
+United States,del,1,155,0.0011,4.8255,4.8359
+United States,lydall,1,199,0.0011,4.8255,4.8294
+United States,michaels,1,114,0.001,4.8255,4.8344
+United States,latch,1,181,0.001,4.8255,4.8321
+United States,pacific biosciences,1,232,0.001,4.8255,4.8268
+United States,therealreal,1,36,0.001,4.8255,4.8316
+United States,cnet,1,133,0.001,4.8255,4.8265
+United States,quality,1,67,0.0009,4.8255,4.8283
+United States,sealy,1,198,0.0009,4.8255,4.8266
+United States,metro,1,171,0.0009,4.8255,4.8475
+United States,adlt,1,157,0.0009,4.8255,4.8261
+United States,unifi,1,241,0.0009,4.8255,4.8256
+United States,mural,1,13,0.0008,4.8255,4.8263
+United States,uap,1,168,0.0008,4.8255,4.8269
+United States,trex,1,140,0.0008,4.8255,4.8269
+United States,tusimple,1,227,0.0008,4.8255,4.8286
+United States,curagen,1,177,0.0008,4.8255,4.8267
+United States,ariad,1,88,0.0008,4.8255,4.829
+United States,lendingclub,1,66,0.0008,4.8255,4.8303
+United States,acg,1,167,0.0007,4.8255,4.8283
+United States,cavalier,1,169,0.0007,4.8255,4.8291
+United States,amag,1,55,0.0007,4.8255,4.8272
+United States,thermo,1,151,0.0007,4.8255,4.8269
+United States,altus,1,190,0.0007,4.8255,4.8267
+United States,cypress,1,188,0.0007,4.8255,4.8281
+United States,encore,1,208,0.0007,4.8255,4.8277
+United States,alkermes,1,196,0.0007,4.8255,4.8294
+United States,quanterix,1,183,0.0007,4.8255,4.8285
+United States,nuscale,1,21,0.0006,4.8255,4.8297
+United States,goodrx,1,45,0.0006,4.8255,4.829
+United States,pinnacle,1,170,0.0006,4.8255,4.8361
+United States,invacare,1,230,0.0006,4.8255,4.8292
+United States,itg,1,152,0.0006,4.8255,4.8348
+United States,salary.com,1,189,0.0006,4.8255,4.8273
+United States,arqule,1,213,0.0006,4.8255,4.8276
+United States,virgin,1,37,0.0005,4.8255,4.8317
+United States,maxtor,1,162,0.0005,4.8255,4.8289
+United States,apellis,1,178,0.0005,4.8255,4.8338
+United States,beam,1,179,0.0005,4.8255,4.8279
+United States,utz,1,40,0.0005,4.8255,4.8315
+United States,science,1,180,0.0004,4.8255,4.8301
+United States,broder,1,202,0.0004,4.8255,4.8302
+United States,chromcraft,1,197,0.0003,4.8255,4.831
+United States,thompson,1,186,0.0003,4.8255,4.8288
+United States,sarcos,1,226,0.0003,4.8255,4.8312
+United States,support.com,1,86,0.0002,4.8255,4.835
+United States,suntron,1,153,0.0002,4.8255,4.8334
+United States,housevalues,1,207,0.0002,4.8255,4.8292
+United States,mcrae,1,172,0.0002,4.8255,4.8304
+United States,codexis,1,229,0.0001,4.8255,4.8311
+United States,icon,2,239 240,0.0,4.8255,4.8716
