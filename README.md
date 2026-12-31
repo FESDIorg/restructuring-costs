@@ -4,6 +4,8 @@ This is the official reproducibility repository of the Foundation for the Econom
 
 The repository provides the data, computational procedures, methodological documentation and verification tools required to reproduce the published results.
 
+Explore the [Cost of Failure Index](https://fesdi.org/cost-of-failure-index) on the FESDI website for interactive country comparisons of restructuring costs.
+
 **Dataset DOI** [10.5281/zenodo.23889748](https://doi.org/10.5281/zenodo.23889748) · **Published** 2 November 2026 · **Licence** [CC BY 4.0](LICENSE.md)
 
 ## Study scope
